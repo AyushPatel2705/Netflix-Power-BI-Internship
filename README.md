@@ -87,9 +87,7 @@ Netflix-Power-BI-Internship/
 ├── PowerBI/
 ├── Dataset/
 ├── Screenshots/
-├── Documentation/
 ├── README.md
-└── .gitignore
 ```
 
 ## 🖼️ Dashboard Preview
