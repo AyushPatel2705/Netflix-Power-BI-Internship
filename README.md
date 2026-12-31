@@ -98,6 +98,8 @@ Netflix-Power-BI-Internship/
 ### Global Content Insights
 ![Global Content Insights](Screenshots/global-content-insights.png)
 
+### Content Growth & Trend Analysis
+![Content Growth & Trend Analysis](Screenshots/Content-Growth-&-Trend-Analysis.png)
 ## 📚 Dataset
 
 The project uses a Netflix titles dataset containing information such as:
